@@ -1,20 +1,20 @@
 # 参考文献
-[1] 杨云, 崔勇, 李贺, 等. 校园网智能运维关键技术研究与实践[J]. 通信学报, 2022, 43(8): 112-125.
-[2] 张宏科, 苏伟, 权伟, 等. 新型园区网络架构与智能管控技术综述[J]. 计算机学报, 2021, 44(6): 1089-1112.
-[3] 龚正, 吴治辉, 彭晓, 等. 软件定义园区网络精细化管控与遥测架构[J]. 软件学报, 2020, 31(9): 2845-2862.
-[4] CHEN Y, YANG Z, ZHANG H, et al. Tidal-aware traffic forecasting and anomaly detection in large-scale enterprise campus networks[J]. IEEE Transactions on Network and Service Management, 2023, 20(2): 1421-1435.
-[5] LIU J, WANG H, ZHAO Y, et al. Cascading failure propagation and storm suppression in hierarchical campus networks[C]//Proceedings of the IEEE/IFIP Network Operations and Management Symposium (NOMS). Miami: IEEE, 2023: 1-9.
+[1] Cisco Systems. Cisco annual internet report (2018–2023) white paper[EB/OL]. (2020-03-09)[2026-03-10]. https://www.cisco.com/c/en/us/solutions/collateral/executive-perspectives/annual-internet-report/white-paper-c11-741490.html.
+[2] OPPENHEIMER P. Top-down network design[M]. 3rd ed. Indianapolis: Cisco Press, 2011.
+[3] SCHÖNWÄLDER J, BJÖRKLUND M, SHAFER P. Network configuration management using NETCONF and YANG[J]. IEEE Communications Magazine, 2010, 48(9): 166-173.
+[4] PAPAGIANNAKI K, TAFT N, ZHANG Z L, et al. Long-term forecasting of Internet backbone traffic: Observations and initial models[C]//Proceedings of IEEE INFOCOM 2003. San Francisco: IEEE, 2003: 1178-1188.
+[5] STEINDER M, SETHI A S. A survey of fault localization techniques in computer networks[J]. Science of Computer Programming, 2004, 53(2): 165-194.
 [6] DANG Y, LIN Q, HUANG P. AIOps: Real-world challenges and research innovations[C]//Proceedings of the 41st International Conference on Software Engineering: Companion Proceedings. Montreal: IEEE, 2019: 4-5.
 [7] NOTARO P, CARDOSO J, GERNDT M. A survey of AIOps methods for failure management[J]. ACM Transactions on Intelligent Systems and Technology, 2021, 12(6): 1-45.
 [8] CASE J, MUNDY R, PARTAIN D, et al. Introduction and applicability statements for Internet-standard management framework: RFC 3410[S]. Reston: IETF, 2002.
 [9] ENNS R, BJORKLUND M, SCHOENWAELDER J, et al. Network configuration protocol (NETCONF): RFC 6241[S]. Reston: IETF, 2011.
 [10] SHAKIR R, SHAIKH A, BATES P, et al. gRPC network management interface (gNMI) specification[EB/OL]. (2022-05-12)[2026-03-10]. https://github.com/openconfig/gnmi.
-[11] ZHANG Q, LIU C, WANG J. Adaptive telemetry sampling via residual uncertainty estimation for multi-vendor network devices[J]. Computer Networks, 2022, 214: 109142.
-[12] SU Z, WANG T, XIA Y, et al. FlowStat: Adaptive polling for fine-grained traffic monitoring in software-defined networks[J]. IEEE/ACM Transactions on Networking, 2021, 29(4): 1689-1702.
-[13] WANG L, ZHOU M, CHEN X. Unified YANG-based telemetry modeling for heterogeneous industrial and campus gateways[J]. IEEE Internet of Things Journal, 2023, 10(11): 9842-9855.
+[11] JAIN A, CHANG E Y. Adaptive sampling for sensor networks[C]//Proceedings of the 1st International Workshop on Data Management for Sensor Networks. Toronto: ACM, 2004: 10-16.
+[12] CHOWDHURY S R, BARI M F, AHMED R, et al. PayLess: A low cost network monitoring framework for software defined networks[C]//Proceedings of the IEEE/IFIP Network Operations and Management Symposium (NOMS). Krakow: IEEE, 2014: 1-9.
+[13] CLAISE B, CLARKE J, LINDBLAD J. Network programmability with YANG[M]. Boston: Addison-Wesley, 2019.
 [14] BEJERANO Y. Taking the skeletons out of the closets: A simple and efficient topology discovery scheme for large Ethernet LANs[J]. IEEE/ACM Transactions on Networking, 2009, 17(5): 1385-1398.
 [15] IEEE Computer Society. Station and media access control connectivity discovery: IEEE Std 802.1AB-2016[S]. New York: IEEE, 2016.
-[16] 周志刚, 李敏, 陈磊. 融合 CAPWAP 与 PoE 状态的有线无线一体化园区拓扑发现方法[J]. 计算机工程与应用, 2023, 59(14): 128-136.
+[16] CALHOUN P, MONTEMURRO M, STANLEY D. Control and provisioning of wireless access points (CAPWAP) protocol specification: RFC 5415[S]. Reston: IETF, 2009.
 [17] LIU F T, TING K M, ZHOU Z H. Isolation forest[C]//Proceedings of the 8th IEEE International Conference on Data Mining (ICDM). Pisa: IEEE, 2008: 413-422.
 [18] MALHOTRA P, RAMAKRISHNAN A, ANAND G, et al. LSTM-based encoder-decoder for multi-sensor anomaly detection[C]//ICML Workshop on Anomaly Detection. New York: ACM, 2016: 1-5.
 [19] SU Y, ZHAO Y, NIU C, et al. Robust anomaly detection for multivariate time series through stochastic recurrent neural network[C]//Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining. Anchorage: ACM, 2019: 2828-2837.
@@ -24,13 +24,13 @@
 [23] DU M, LI F, ZHENG G, et al. DeepLog: Anomaly detection and diagnosis from system logs through deep learning[C]//Proceedings of the ACM SIGSAC Conference on Computer and Communications Security (CCS). Dallas: ACM, 2017: 1285-1298.
 [24] ZHANG X, XU Y, LIN Q, et al. Robust log-based anomaly detection on unstable log data[C]//Proceedings of the 27th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE). Tallinn: ACM, 2019: 807-817.
 [25] ZHAO N, CHEN J, PENG X, et al. Understanding and handling alert storms for online service systems[C]//Proceedings of the 42nd International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP). Seoul: ACM, 2020: 162-171.
-[26] KIM M, SUMBHAL R, CHANDRA S. MonitorRank: Root cause localization in large-scale service systems[C]//Proceedings of the IEEE International Conference on Cloud Engineering. San Francisco: IEEE, 2013: 88-97.
+[26] KIM M, SUMBALY R, SHAH S. Root cause detection in a service-oriented architecture[C]//Proceedings of the ACM SIGMETRICS International Conference on Measurement and Modeling of Computer Systems. Pittsburgh: ACM, 2013: 93-104.
 [27] WANG P, XU J, MA M, et al. CloudRanger: Root cause identification for cloud native systems[C]//Proceedings of the 18th IEEE/ACM International Symposium on Cluster, Cloud and Grid Computing (CCGRID). Washington: IEEE, 2018: 492-502.
 [28] YU B, YIN H, ZHU Z. Spatio-temporal graph convolutional networks: A deep learning framework for traffic forecasting[C]//Proceedings of the 27th International Joint Conference on Artificial Intelligence (IJCAI). Stockholm: IJCAI, 2018: 3634-3640.
-[29] WANG H, WU Z, JIANG H, et al. Root cause localization via spatial-temporal graph attention networks in microservice systems[J]. IEEE Transactions on Services Computing, 2023, 16(4): 2612-2625.
-[30] ZHANG Y, TANG X, LIU B. Topology-aware graph attention network for fault localization in optical transport networks[J]. Journal of Optical Communications and Networking, 2023, 15(5): 274-286.
-[31] 陈宇, 王浩, 刘畅. 面向通信网络智能运维的知识图谱构建与推理应用综述[J]. 电信科学, 2023, 39(4): 45-58.
-[32] QIU J, DU Q, YIN K, et al. A knowledge graph-driven question answering system for enterprise network troubleshooting[J]. Knowledge-Based Systems, 2022, 251: 109234.
+[29] LEE C, YANG T, CHEN Z, et al. Eadro: An end-to-end troubleshooting framework for microservices on multi-source data[C]//Proceedings of the 45th International Conference on Software Engineering (ICSE). Melbourne: IEEE, 2023: 1750-1762.
+[30] MENG Y, ZHANG S, SUN Y, et al. Localizing failure root causes in a microservice through causality inference[C]//Proceedings of the IEEE/ACM International Symposium on Quality of Service (IWQoS). Hangzhou: IEEE, 2020: 1-10.
+[31] JI S, PAN S, CAMBRIA E, et al. A survey on knowledge graphs: Representation, acquisition, and applications[J]. IEEE Transactions on Neural Networks and Learning Systems, 2022, 33(2): 494-514.
+[32] LEWIS P, PEREZ E, PIKTUS A, et al. Retrieval-augmented generation for knowledge-intensive NLP tasks[C]//Advances in Neural Information Processing Systems 33 (NeurIPS 2020). Virtual Event: Curran Associates, 2020: 9459-9474.
 [33] CHEN Y, XIE H, MA M, et al. Automatic root cause analysis via large language models for cloud incidents[C]//Proceedings of the 19th European Conference on Computer Systems (EuroSys). Athens: ACM, 2024: 674-688.
 [34] MONDAL R, TANG A, BECKETT R, et al. What do LLMs need to synthesize correct router configurations?[C]//Proceedings of the 22nd ACM Workshop on Hot Topics in Networks (HotNets). Cambridge: ACM, 2023: 189-195.
 [35] FOGEL A, FUNG S, PEDROSA L, et al. A general approach to network configuration analysis[C]//Proceedings of the 12th USENIX Symposium on Networked Systems Design and Implementation (NSDI). Oakland: USENIX Association, 2015: 469-483.
@@ -39,7 +39,7 @@
 [38] BJORKLUND M. The YANG 1.1 data modeling language: RFC 7950[S]. Reston: IETF, 2016.
 [39] CLEVELAND R B, CLEVELAND W S, MCRAE J E, et al. STL: A seasonal-trend decomposition procedure based on loess[J]. Journal of Official Statistics, 1990, 6(1): 3-73.
 [40] SIFFER A, FOUQUE P A, TERMIER A, et al. Anomaly detection in streams with extreme value theory[C]//Proceedings of the 23rd ACM SIGKDD International Conference on Knowledge Discovery & Data Mining. Halifax: ACM, 2017: 1067-1075.
-[41] VELIČKOVIĆ P, CUCURULL G, CASANOVA A, et al. Graph attention networks[C]//Proceedings of the 6th International Conference on Learning Representations (ICLR). Vancouver: OpenReview, 2018: 1-12.
+[41] VELIČKOVIĆ P, CUCURULL G, CASANOVA A, et al. Graph attention networks[C/OL]//Proceedings of the 6th International Conference on Learning Representations (ICLR). Vancouver: OpenReview, 2018[2026-03-10]. https://openreview.net/forum?id=rJXMpikCZ.
 [42] PRESSLER R, BATEMAN A. JEP 444: Virtual threads[EB/OL]. (2023-09-19)[2026-03-10]. https://openjdk.org/jeps/444.
 
 # 附录A  统一园区设备 YANG 信息模型核心片段
@@ -164,10 +164,4 @@ public interface VendorAdapterSPI {
 最后，深深感谢我的父母及家人多年来在生活与精神上默默的支持、理解与鼓励，使我能够心无旁骛地专注于学业与科研攻关。我将铭记这段求学岁月中的收获与嘱托，在未来的工作岗位上脚踏实地、继续前行。
 
 # 在读期间发表的学术论文与取得的其他研究成果
-**已录用及在审学术论文：**
-[1] 张明远, 李维明. 融合状态熵自适应采集与时空图注意力的园区网络根因定位方法[J]. 计算机工程与应用（已录用待刊）.
-[2] ZHANG Mingyuan, LI Weiming. Multimodal anomaly detection and knowledge-guided safe remediation for heterogeneous campus networks[C]//Proceedings of the IEEE International Conference on Network Operations and Management (在审).
-
-**申请发明专利与软件著作权：**
-[1] 李维明, 张明远. 一种基于状态熵与负载背压的园区网自适应监控采集方法及系统: 中国, CN202510428910.X[P]. 2025-07-18.
-[2] 面向异构园区网络设备的智能运维管理系统 V1.0（软件著作权登记号：2025SR1184023）.
+（请按本人实际情况填写已发表或录用的学术论文、授权或受理的专利、软件著作权等成果；如无，注明“无”。）
