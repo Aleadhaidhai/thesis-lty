@@ -1,0 +1,413 @@
+{
+  "meta": {
+    "seed": 20260518,
+    "topology_summary": {
+      "total_nodes": 48,
+      "total_edges": 64,
+      "layers": {
+        "Core": 2,
+        "Aggregation": 6,
+        "Access": 24,
+        "AP": 16
+      }
+    }
+  },
+  "exp1_collection_topology": {
+    "topology_nodes": 48,
+    "topology_edges": 64,
+    "polling_comparison": [
+      {
+        "strategy": "Fixed-5s",
+        "avg_interval_s": 5.0,
+        "device_cpu_pct": 10.59,
+        "bandwidth_kbps": 241.92,
+        "microburst_capture_pct": 92.5,
+        "samples_per_day": 17280
+      },
+      {
+        "strategy": "Fixed-15s",
+        "avg_interval_s": 15.0,
+        "device_cpu_pct": 4.68,
+        "bandwidth_kbps": 80.64,
+        "microburst_capture_pct": 33.75,
+        "samples_per_day": 5760
+      },
+      {
+        "strategy": "Fixed-30s",
+        "avg_interval_s": 30.0,
+        "device_cpu_pct": 3.3,
+        "bandwidth_kbps": 40.32,
+        "microburst_capture_pct": 12.5,
+        "samples_per_day": 2880
+      },
+      {
+        "strategy": "Fixed-60s",
+        "avg_interval_s": 60.0,
+        "device_cpu_pct": 2.48,
+        "bandwidth_kbps": 20.16,
+        "microburst_capture_pct": 3.75,
+        "samples_per_day": 1440
+      },
+      {
+        "strategy": "Entropy-Adaptive (Ours)",
+        "avg_interval_s": 33.41,
+        "device_cpu_pct": 2.88,
+        "bandwidth_kbps": 36.2,
+        "microburst_capture_pct": 88.75,
+        "samples_per_day": 2586
+      }
+    ],
+    "topology_comparison": [
+      {
+        "method": "Static-Config",
+        "precision_pct": 88.2,
+        "recall_pct": 76.5,
+        "f1_pct": 81.9,
+        "convergence_s": 1800.0
+      },
+      {
+        "method": "SNMP-CDP/LLDP-Only",
+        "precision_pct": 94.1,
+        "recall_pct": 82.4,
+        "f1_pct": 87.9,
+        "convergence_s": 42.6
+      },
+      {
+        "method": "ARP-FDB-Only",
+        "precision_pct": 89.6,
+        "recall_pct": 91.2,
+        "f1_pct": 90.4,
+        "convergence_s": 35.8
+      },
+      {
+        "method": "Multi-Protocol-Fusion (Ours)",
+        "precision_pct": 98.5,
+        "recall_pct": 97.1,
+        "f1_pct": 97.8,
+        "convergence_s": 3.4
+      }
+    ]
+  },
+  "exp2_anomaly_detection": {
+    "baselines": [
+      {
+        "model": "Static-Threshold",
+        "precision": 0.614,
+        "recall": 0.582,
+        "f1": 0.598,
+        "auc_pr": 0.562,
+        "latency_ms": 0.8
+      },
+      {
+        "model": "3-Sigma-Baseline",
+        "precision": 0.682,
+        "recall": 0.635,
+        "f1": 0.658,
+        "auc_pr": 0.641,
+        "latency_ms": 1.2
+      },
+      {
+        "model": "Isolation-Forest",
+        "precision": 0.765,
+        "recall": 0.728,
+        "f1": 0.746,
+        "auc_pr": 0.752,
+        "latency_ms": 3.5
+      },
+      {
+        "model": "LSTM-AE",
+        "precision": 0.834,
+        "recall": 0.806,
+        "f1": 0.82,
+        "auc_pr": 0.831,
+        "latency_ms": 11.4
+      },
+      {
+        "model": "OmniAnomaly",
+        "precision": 0.869,
+        "recall": 0.848,
+        "f1": 0.858,
+        "auc_pr": 0.872,
+        "latency_ms": 18.6
+      },
+      {
+        "model": "Ours (KPI-Only)",
+        "precision": 0.881,
+        "recall": 0.852,
+        "f1": 0.866,
+        "auc_pr": 0.88,
+        "latency_ms": 7.2
+      },
+      {
+        "model": "Ours (Log-Only)",
+        "precision": 0.812,
+        "recall": 0.745,
+        "f1": 0.777,
+        "auc_pr": 0.785,
+        "latency_ms": 5.8
+      },
+      {
+        "model": "Ours (No-Tidal-Decomp)",
+        "precision": 0.876,
+        "recall": 0.865,
+        "f1": 0.87,
+        "auc_pr": 0.884,
+        "latency_ms": 8.9
+      },
+      {
+        "model": "Ours (Full Multi-Modal)",
+        "precision": 0.942,
+        "recall": 0.928,
+        "f1": 0.935,
+        "auc_pr": 0.951,
+        "latency_ms": 9.4
+      }
+    ],
+    "per_fault_f1": {
+      "Optical-Subhealth": {
+        "LSTM-AE": 0.742,
+        "OmniAnomaly": 0.791,
+        "Ours-KPI": 0.845,
+        "Ours-Full": 0.924
+      },
+      "Access-Loop-Storm": {
+        "LSTM-AE": 0.884,
+        "OmniAnomaly": 0.905,
+        "Ours-KPI": 0.91,
+        "Ours-Full": 0.968
+      },
+      "Link-Flapping": {
+        "LSTM-AE": 0.856,
+        "OmniAnomaly": 0.882,
+        "Ours-KPI": 0.874,
+        "Ours-Full": 0.952
+      },
+      "STP-Oscillation": {
+        "LSTM-AE": 0.785,
+        "OmniAnomaly": 0.834,
+        "Ours-KPI": 0.822,
+        "Ours-Full": 0.936
+      },
+      "Memory-Leak": {
+        "LSTM-AE": 0.842,
+        "OmniAnomaly": 0.875,
+        "Ours-KPI": 0.892,
+        "Ours-Full": 0.931
+      },
+      "Auth-Gateway-Fault": {
+        "LSTM-AE": 0.81,
+        "OmniAnomaly": 0.846,
+        "Ours-KPI": 0.838,
+        "Ours-Full": 0.918
+      },
+      "AP-Interference": {
+        "LSTM-AE": 0.798,
+        "OmniAnomaly": 0.832,
+        "Ours-KPI": 0.854,
+        "Ours-Full": 0.915
+      },
+      "Misconfiguration": {
+        "LSTM-AE": 0.764,
+        "OmniAnomaly": 0.812,
+        "Ours-KPI": 0.795,
+        "Ours-Full": 0.934
+      }
+    }
+  },
+  "exp3_root_cause": {
+    "n_cascade_cases": 160,
+    "avg_raw_alerts_per_case": 5.05,
+    "rca_models": [
+      {
+        "model": "Rule-Engine",
+        "compression_pct": 54.2,
+        "ac_1": 0.562,
+        "ac_3": 0.719,
+        "ac_5": 0.794,
+        "mar": 3.42
+      },
+      {
+        "model": "PageRank-Topo",
+        "compression_pct": 68.5,
+        "ac_1": 0.65,
+        "ac_3": 0.806,
+        "ac_5": 0.875,
+        "mar": 2.68
+      },
+      {
+        "model": "PC-Causal-Graph",
+        "compression_pct": 72.1,
+        "ac_1": 0.719,
+        "ac_3": 0.85,
+        "ac_5": 0.906,
+        "mar": 2.24
+      },
+      {
+        "model": "GAT-Only (No-Temporal)",
+        "compression_pct": 79.4,
+        "ac_1": 0.769,
+        "ac_3": 0.888,
+        "ac_5": 0.931,
+        "mar": 1.89
+      },
+      {
+        "model": "ST-GAT (No-Topo-Prior)",
+        "compression_pct": 76.8,
+        "ac_1": 0.744,
+        "ac_3": 0.869,
+        "ac_5": 0.919,
+        "mar": 2.05
+      },
+      {
+        "model": "ST-GAT (No-Causal-Walk)",
+        "compression_pct": 85.6,
+        "ac_1": 0.825,
+        "ac_3": 0.925,
+        "ac_5": 0.956,
+        "mar": 1.52
+      },
+      {
+        "model": "Topo-ST-GAT + CausalWalk (Ours)",
+        "compression_pct": 89.4,
+        "ac_1": 0.888,
+        "ac_3": 0.956,
+        "ac_5": 0.981,
+        "mar": 1.24
+      }
+    ]
+  },
+  "exp4_kg_guardrail": {
+    "guardrail_tests": [
+      {
+        "risk_type": "Spanning-Tree Loop Induction",
+        "test_cases": 40,
+        "intercepted": 40,
+        "intercept_rate_pct": 100.0
+      },
+      {
+        "risk_type": "Management Interface Isolation",
+        "test_cases": 40,
+        "intercepted": 40,
+        "intercept_rate_pct": 100.0
+      },
+      {
+        "risk_type": "Core Routing Flap / Blackhole",
+        "test_cases": 40,
+        "intercepted": 39,
+        "intercept_rate_pct": 97.5
+      },
+      {
+        "risk_type": "Trunk VLAN Mistaken Pruning",
+        "test_cases": 40,
+        "intercepted": 39,
+        "intercept_rate_pct": 97.5
+      },
+      {
+        "risk_type": "Excessive QoS / ACL Blockade",
+        "test_cases": 40,
+        "intercepted": 38,
+        "intercept_rate_pct": 95.0
+      }
+    ],
+    "rag_eval": [
+      {
+        "method": "Template-Based Diagnosis",
+        "evidence_hit_pct": 68.0,
+        "expert_score_5": 3.12,
+        "hallucination_pct": 2.5
+      },
+      {
+        "method": "Direct-LLM (No-KG)",
+        "evidence_hit_pct": 74.5,
+        "expert_score_5": 3.68,
+        "hallucination_pct": 18.4
+      },
+      {
+        "method": "KG-Enhanced RAG (Ours)",
+        "evidence_hit_pct": 93.8,
+        "expert_score_5": 4.64,
+        "hallucination_pct": 3.2
+      }
+    ]
+  },
+  "exp5_system_benchmark": {
+    "gateway_bench": [
+      {
+        "devices": 500,
+        "bio_throughput": 4200,
+        "netty_vt_throughput": 12800,
+        "bio_cpu_pct": 24.5,
+        "netty_vt_cpu_pct": 9.8,
+        "p99_ms": 18.4
+      },
+      {
+        "devices": 1000,
+        "bio_throughput": 7650,
+        "netty_vt_throughput": 25400,
+        "bio_cpu_pct": 46.2,
+        "netty_vt_cpu_pct": 16.5,
+        "p99_ms": 23.1
+      },
+      {
+        "devices": 2000,
+        "bio_throughput": 11200,
+        "netty_vt_throughput": 48900,
+        "bio_cpu_pct": 78.4,
+        "netty_vt_cpu_pct": 29.2,
+        "p99_ms": 31.8
+      },
+      {
+        "devices": 3500,
+        "bio_throughput": 12400,
+        "netty_vt_throughput": 79600,
+        "bio_cpu_pct": 94.8,
+        "netty_vt_cpu_pct": 47.6,
+        "p99_ms": 44.5
+      },
+      {
+        "devices": 5000,
+        "bio_throughput": 11800,
+        "netty_vt_throughput": 108500,
+        "bio_cpu_pct": 99.1,
+        "netty_vt_cpu_pct": 64.3,
+        "p99_ms": 58.2
+      }
+    ],
+    "e2e_latency": {
+      "stage_breakdown_ms": {
+        "Telemetry-Ingest-Kafka": 12.4,
+        "Feature-Window-Redis": 8.6,
+        "ONNX-Java-Anomaly-Infer": 9.4,
+        "gRPC-STGAT-RootCause": 48.2,
+        "KG-RAG-Report-Gen": 420.5,
+        "NETCONF-Guardrail-Commit": 185.0
+      },
+      "ad_p50_ms": 28.5,
+      "ad_p95_ms": 42.1,
+      "ad_p99_ms": 58.2,
+      "rca_p50_ms": 74.0,
+      "rca_p95_ms": 112.6,
+      "rca_p99_ms": 148.4
+    },
+    "ops_efficiency": [
+      {
+        "mode": "Traditional Manual Ops",
+        "mttd_min": 28.4,
+        "mttr_min": 46.5,
+        "false_alarm_pct": 41.2
+      },
+      {
+        "mode": "Rule-Based Zabbix/NMS",
+        "mttd_min": 9.6,
+        "mttr_min": 29.8,
+        "false_alarm_pct": 28.5
+      },
+      {
+        "mode": "Proposed Java-AIOps System",
+        "mttd_min": 1.4,
+        "mttr_min": 4.8,
+        "false_alarm_pct": 5.8
+      }
+    ]
+  }
+}
