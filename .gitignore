@@ -6,3 +6,4 @@ qa_pages/
 build/font_test*
 build/all_math.md
 build/equations.docx
+.env

@@ -11,6 +11,7 @@ import copy
 import glob
 import os
 import re
+import shutil
 import subprocess
 import sys
 import pymupdf
@@ -27,9 +28,16 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHAPTERS_DIR = os.path.join(BASE_DIR, "chapters")
 BUILD_DIR = os.path.join(BASE_DIR, "build")
 OUT_DIR = os.path.join(BASE_DIR, "output")
-FONTCONFIG_PATH = os.path.join(BUILD_DIR, "fonts_override.conf")
-SOFFICE_BIN = "/Applications/LibreOffice.app/Contents/MacOS/soffice"
-PANDOC_BIN = "/opt/homebrew/bin/pandoc"
+FONTCONFIG_PATH = os.environ.get("THESIS_FONTCONFIG") or os.path.join(
+    BUILD_DIR, "fonts_override.conf" if sys.platform == "darwin" else "fonts_override_linux.conf"
+)
+SOFFICE_BIN = (
+    os.environ.get("SOFFICE_BIN")
+    or shutil.which("soffice")
+    or shutil.which("libreoffice")
+    or "/Applications/LibreOffice.app/Contents/MacOS/soffice"
+)
+PANDOC_BIN = os.environ.get("PANDOC_BIN") or shutil.which("pandoc") or "/opt/homebrew/bin/pandoc"
 
 TITLE_FILE = "面向园区网络设备的智能运维管理系统设计与实现"
 

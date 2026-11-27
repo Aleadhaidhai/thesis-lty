@@ -1,0 +1,16 @@
+services:
+  dev:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ../..:/workspaces:cached
+    command: sleep infinity
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:mysql://mysql:3306/campus_aiops
+      REDIS_HOST: redis
+      KAFKA_BOOTSTRAP_SERVERS: kafka:9092
+      TDENGINE_REST_URL: http://tdengine:6041
+      ES_URL: http://elasticsearch:9200
+      NEO4J_URI: bolt://neo4j:7687
+    mem_limit: 6g

@@ -1,0 +1,72 @@
+{
+  "name": "campus-aiops-thesis",
+  "dockerComposeFile": [
+    "docker-compose.devcontainer.yml",
+    "../docker-compose.yml"
+  ],
+  "service": "dev",
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+  "runServices": [
+    "dev",
+    "mysql",
+    "redis",
+    "kafka",
+    "tdengine",
+    "elasticsearch",
+    "neo4j"
+  ],
+  "shutdownAction": "stopCompose",
+  "hostRequirements": {
+    "cpus": 4,
+    "memory": "16gb",
+    "storage": "32gb"
+  },
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": {
+      "version": "3.12"
+    },
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "none",
+      "installMaven": "true",
+      "installGradle": "false"
+    },
+    "ghcr.io/devcontainers/features/docker-outside-of-docker:1": {}
+  },
+  "forwardPorts": [
+    3306,
+    6379,
+    9092,
+    6041,
+    9200,
+    7474,
+    7687
+  ],
+  "portsAttributes": {
+    "3306": { "label": "MySQL 8.4" },
+    "6379": { "label": "Redis 7.4" },
+    "9092": { "label": "Kafka 3.8" },
+    "6041": { "label": "TDengine REST" },
+    "9200": { "label": "Elasticsearch 8" },
+    "7474": { "label": "Neo4j Browser" },
+    "7687": { "label": "Neo4j Bolt" }
+  },
+  "containerEnv": {
+    "SOFFICE_BIN": "/usr/bin/soffice",
+    "PANDOC_BIN": "/usr/bin/pandoc"
+  },
+  "remoteEnv": {
+    "THESIS_FONTCONFIG": "${containerWorkspaceFolder}/build/fonts_override_linux.conf"
+  },
+  "postCreateCommand": "bash .devcontainer/post-create.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack",
+        "vmware.vscode-boot-dev-pack",
+        "ms-python.python",
+        "redhat.vscode-yaml"
+      ]
+    }
+  },
+  "remoteUser": "vscode"
+}
